@@ -35,7 +35,7 @@ DEBUG = True
 # Lista de hosts/dominios permitidos para servir la aplicación
 # Vacío en desarrollo, en producción debe incluir el dominio real
 # Ejemplo: ['miapp.com', 'www.miapp.com']
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ["*"]
 
 
 # Definición de aplicaciones instaladas en el proyecto
